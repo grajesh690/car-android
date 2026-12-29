@@ -1,0 +1,13 @@
+# Signing key and password: back these up somewhere private, never here
+.private/
+*.jks
+*.keystore
+
+# Build output
+build/
+*.apk
+
+# Device logs (contain hardware addresses and other identifiers)
+audit/
+
+.DS_Store

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Glass Home</string>
+    <style name="Home" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:alertDialogTheme">@style/Menu</item>
+    </style>
+    <!-- Bigger rows, so the menu is easy to hit in a car. -->
+    <style name="Menu" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:listPreferredItemHeightSmall">76dp</item>
+        <item name="android:textAppearanceListItemSmall">@style/MenuText</item>
+    </style>
+    <style name="MenuText" parent="@android:style/TextAppearance.Material.Subhead">
+        <item name="android:textSize">24sp</item>
+    </style>
+</resources>
