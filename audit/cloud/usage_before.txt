@@ -1,0 +1,53 @@
+  mCurrentFocus=Window{b13afd9 u0 car.glass.launcher/car.glass.launcher.MainActivity}
+  mLastUserActivityTime=229731 (72746 ms ago)
+vel=0.022700625
+--- package
+    userId=1000
+    sharedUser=SharedUserSetting{4c30eff android.uid.system/1000}
+    versionName=V7.3.0.240119
+    privateFlags=[ PRIVILEGED PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE ]
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP ]
+    User 0: ceDataInode=-4294894264 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false virtual=false
+    userId=1000
+    sharedUser=SharedUserSetting{4c30eff android.uid.system/1000}
+    versionName=V7.2.2.230316
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE ]
+--- its services and who is connected
+  * ServiceRecord{538d1b7 u0 com.tw.core/.model.DameonService}
+    app=ProcessRecord{287679a 5083:com.tw.core/1000}
+    lastActivity=-4m37s748ms restartTime=-4m37s933ms createdFromFg=false
+          ConnectionRecord{52c38a8 u0 CR com.tw.core/.model.DameonService:@5438cb}
+      ConnectionRecord{52c38a8 u0 CR com.tw.core/.model.DameonService:@5438cb}
+  * ServiceRecord{3a460b6 u0 com.tw.core/.model.MainService}
+    app=ProcessRecord{287679a 5083:com.tw.core/1000}
+    lastActivity=-4m9s423ms restartTime=-4m37s944ms createdFromFg=false
+          ConnectionRecord{1b0f643 u0 CR com.tw.core/.model.MainService:@9c34ff2}
+      ConnectionRecord{1b0f643 u0 CR com.tw.core/.model.MainService:@9c34ff2}
+  * ServiceRecord{8f3f858 u0 com.tw.coreservice/com.tw.tdservice.service.MainService}
+    app=ProcessRecord{1cd2fd0 6492:com.tw.coreservice/1000}
+    lastActivity=-4m26s414ms restartTime=-4m26s414ms createdFromFg=false
+  * ConnectionRecord{52c38a8 u0 CR com.tw.core/.model.DameonService:@5438cb}
+  * ConnectionRecord{1b0f643 u0 CR com.tw.core/.model.MainService:@9c34ff2}
+--- its providers
+  * ContentProviderRecord{3ceebc9 u0 com.android.providers.telephony/.TelephonyProvider}
+  * ContentProviderRecord{e9d78fc u0 com.android.providers.telephony/.MmsProvider}
+  * ContentProviderRecord{4b24dda u0 com.android.providers.telephony/.CarrierProvider}
+  * ContentProviderRecord{bc728e8 u0 com.android.providers.settings/.SettingsProvider}
+    Connections:
+      -> 3093:com.tw.service/1000 s1/1 u0/0 +4m49s625ms
+      -> 3300:com.android.systemui/u0a22 s1/1 u0/0 +4m49s318ms
+      -> 3260:com.android.inputmethod.latin/u0a46 s1/1 u0/0 +4m48s847ms
+      -> 3580:car.glass.launcher/u0a68 s1/1 u0/0 +4m48s616ms
+      -> 3537:com.android.phone/1001 s1/1 u0/0 +4m48s165ms
+--- its live connections
+uid 1000
+tcp6       0      0 2401:4900:cae5:24:60852 2001:4860:4845:400::443 ESTABLISHED
+tcp6       0      0 ::ffff:172.20.10.:47672 ::ffff:142.250.66.1:443 ESTABLISHED
+tcp6       0      0 2401:4900:cae5:24:49096 2001:4860:4842:400::443 ESTABLISHED
+tcp6       0      0 2401:4900:cae5:24:53820 2001:4860:482d:9b00:443 ESTABLISHED
+tcp6       0      0 ::ffff:172.20.10.4:5555 ::ffff:172.20.10.:49950 ESTABLISHED
+tcp6       0      0 2401:4900:cae5:24:45474 2001:4860:4843:400::443 ESTABLISHED
+tcp6       0      0 2401:4900:cae5:24:49098 2001:4860:4842:400::443 ESTABLISHED
+tcp6       0      0 2401:4900:cae5:24:59304 2404:6800:4000:102:5228 ESTABLISHED
+tcp6       0      0 2401:4900:cae5:24:39222 2001:4860:4847:400::443 ESTABLISHED
+tcp6       0      0 ::ffff:172.20.10.:42180 ::ffff:47.236.251.:1883 ESTABLISHED

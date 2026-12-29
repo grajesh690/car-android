@@ -1,0 +1,10 @@
+package:/data/app/com.google.android.youtube-NBCp2Ei70X5GfMNJgEeWtw==/base.apk=com.google.android.youtube
+package:/data/app/com.shihab.diplay-3c54XmTevv0SG8ppmBdk1A==/base.apk=com.shihab.diplay
+package:/data/app/in.startv.hotstar-CpNzwn9jbfIt0LF1d4q_dg==/base.apk=in.startv.hotstar
+package:/data/app/com.google.android.apps.maps-vGbIIjgONxboOmcIbbA0qg==/base.apk=com.google.android.apps.maps
+package:/data/app/com.netflix.mediaclient-9QuxHO8_neRGUcFjV30y8Q==/base.apk=com.netflix.mediaclient
+package:/data/app/com.spotify.music-FzLUZ82kgy4PnPHyN062yg==/base.apk=com.spotify.music
+package:/data/app/com.tw.color-IfW9TWyHEe_wPhmV7HnsaQ==/base.apk=com.tw.color
+package:/data/app/com.androits.gps.test.pro-TyDadCYT2Rmgp7lbsTYIcg==/base.apk=com.androits.gps.test.pro
+package:/data/app/com.termux-9172N3rWaZPolRQ-CDCkMQ==/base.apk=com.termux
+package:/data/app/com.alensw.PicFolder-EtLBl_K8SqMNR3y81ZuL6w==/base.apk=com.alensw.PicFolder

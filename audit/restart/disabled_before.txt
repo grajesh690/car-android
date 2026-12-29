@@ -1,0 +1,8 @@
+package:com.abupdate.fota_demo_iot
+package:com.alensw.PicFolder
+package:com.android.dreams.basic
+package:com.android.printservice.recommendation
+package:com.android.printspooler
+package:com.google.android.ims
+package:com.google.android.partnersetup
+package:com.google.android.webview

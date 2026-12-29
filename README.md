@@ -16,6 +16,8 @@ The audio controls use the stereo maker's own interfaces, so they only work on t
 | `launcher/` | The app's source and build script |
 | `design/` | Design mock-ups; `glass.html` is the one that was built |
 | `carplay-screenshots/` | Pictures from the stereo |
+| `release/` | The built app, ready to install |
+| `audit/` | App and process lists from the stereo before and after each change |
 | `restore-old-home.sh` | Turns the original home screen back on and makes it the default |
 | `undo-debloat.sh` | Turns every disabled app back on, including the cloud service |
 

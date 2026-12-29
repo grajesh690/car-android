@@ -1,0 +1,573 @@
+Tasks: 184 total,   1 running, 183 sleeping,   0 stopped,   0 zombie
+Mem:   2046752k total,  1958688k used,    88064k free,    51268k buffers
+Swap:   262140k total,     9252k used,   252888k free,  1056104k cached
+400%cpu  40%user   0%nice  54%sys 306%idle   0%iow   0%irq   0%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS                       
+ 8541 shell        20   0 5.3M 2.5M 2.0M R 22.8   0.1   0:00.13 top -b -n 3 -d 4
+ 2349 system       18  -2 1.2G 188M 151M S  5.7   9.4   4:19.62 system_server
+13363 u0_a17       20   0 1.1G 112M 103M S  2.8   5.5   0:03.32 com.android.vending:instant_app_installer
+ 8818 u0_a51       20   0 1.2G 158M 127M S  2.8   7.9   0:40.85 com.google.android.youtube
+ 5725 root         20   0 4.3M 2.1M 1.7M S  2.8   0.1   0:27.52 sh /system/bin/z-link.sh
+ 3056 u0_a11       20   0 1.2G 214M 164M S  2.8  10.6   4:19.62 com.google.android.gms.persistent
+ 3021 root         -2   0    0    0    0 S  2.8   0.0   3:45.88 [xradio_bh]
+ 1678 system       -2  -8  61M  12M 9.1M S  2.8   0.5   4:36.72 surfaceflinger
+ 1647 root         20   0    0    0    0 S  2.8   0.0   0:19.00 [kworker/u8:4]
+ 1630 gps          20   0  10M 4.5M 3.9M S  2.8   0.2   1:28.52 android.hardware.gnss@1.0-service
+ 1497 root         20   0  22M 4.8M 4.0M S  2.8   0.2   0:39.98 netd
+  986 root         20   0 2.3M 1.2M 972K S  2.8   0.0   2:06.22 ueventd
+  640 root         20   0    0    0    0 S  2.8   0.0   0:35.39 [vsync proc 1]
+    6 root         20   0    0    0    0 S  2.8   0.0   0:21.50 [kworker/u8:0]
+28157 mdnsr        20   0 2.1M 892K 636K S  0.0   0.0   0:00.04 mdnsd
+28130 shell        20   0  22M 1.0M 904K S  0.0   0.0   0:00.35 adbd --root_seclabel=u:r:su:s0
+23571 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kworker/0:2]
+32634 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kworker/0:1]
+23717 audioserver  20   0  27M  11M  10M S  0.0   0.5   0:00.44 audioserver
+23716 audioserver  20   0  14M 7.1M 6.0M S  0.0   0.3   0:00.19 android.hardware.audio@2.0-service
+ 6333 u0_a66       10 -10 6.1M 3.3M 2.6M S  0.0   0.1   0:00.18 bash -l
+ 4105 u0_a66       20   0 1.1G 163M 114M S  0.0   8.1   0:35.30 com.termux
+20090 system       20   0 1.0G  49M  43M S  0.0   2.4   0:00.17 com.android.keychain
+ 7991 u0_a17       20   0 1.1G  98M  91M S  0.0   4.8   0:03.89 com.android.vending:recovery_mode
+23785 root         20   0    0    0    0 S  0.0   0.0   0:08.79 [kworker/u8:7]
+22056 root         20   0    0    0    0 S  0.0   0.0   0:14.98 [kworker/u8:6]
+10946 u0_a12       20   0 1.0G  87M  78M S  0.0   4.3   0:08.01 com.google.android.packageinstaller
+32565 u0_i3        20   0 1.1G 133M 115M S  0.0   6.6   0:20.93 com.android.chrome:sandboxed
+32108 u0_a42       20   0 1.1G 107M  98M S  0.0   5.3   0:31.61 com.android.chrome:privileged_process0
+21763 u0_a30       20   0 1.2G 143M 125M S  0.0   7.1   0:13.44 com.google.android.apps.maps
+21489 u0_a7        20   0 1.0G  74M  66M S  0.0   3.6   0:12.97 android.process.media
+20687 u0_a5        20   0 1.0G  53M  48M S  0.0   2.6   0:00.38 com.android.defcontainer
+13643 bluetooth    20   0 1.0G  65M  58M S  0.0   3.2   0:00.29 com.android.bluetooth
+ 9780 u0_a11       20   0 1.2G 153M 136M S  0.0   7.6   0:14.41 com.google.android.gms.ui
+ 8811 root          0 -20    0    0    0 S  0.0   0.0   0:00.06 [kworker/u9:1]
+ 7507 system       20   0 1.0G  61M  55M S  0.0   3.0   0:00.26 com.tw.coreservice
+ 6564 u0_a17       20   0 1.1G 127M 115M S  0.0   6.3   0:54.24 com.android.vending:background
+ 6008 system       20   0 1.0G  68M  60M S  0.0   3.4   0:00.94 com.tw.core
+ 5925 system       10 -10 1.1G 132M 109M S  0.0   6.6   0:45.31 com.android.settings
+ 5591 u0_a55       20   0 1.0G  70M  64M S  0.0   3.4   0:01.51 com.alensw.PicFolder:service
+ 5570 u0_a55       20   0 4.3M 1.0M 716K S  0.0   0.0   0:00.04 daemon -p com.alensw.PicFolder -s com.alensw.service.CoreService -t 120000
+ 5390 u0_a55       20   0 1.0G  81M  70M S  0.0   4.0   0:14.05 com.alensw.PicFolder:core
+ 5212 u0_a11       20   0 1.0G  64M  57M S  0.0   3.1   0:01.50 com.google.process.gapps
+ 4819 u0_a11       20   0 1.4G 205M 167M S  0.0  10.2   1:39.40 com.google.android.gms
+ 4584 u0_a29       20   0 1.0G  81M  68M S  0.0   4.0   0:01.19 com.tw.radio
+ 3905 system       20   0 1.0G  66M  59M S  0.0   3.2   0:00.71 com.abupdate.fota_demo_iot
+ 3841 u0_a42       20   0 1.2G 200M 159M S  0.0  10.0   2:42.33 com.android.chrome
+ 3673 u0_a11       20   0 1.0G  59M  53M S  0.0   2.9   0:02.35 com.google.process.gservices
+ 3637 u0_a14       20   0 1.2G 156M 102M S  0.0   7.7   0:59.33 com.dofun.variety
+ 3600 radio        20   0 1.0G  79M  71M S  0.0   3.9   0:01.47 com.android.phone
+ 3400 webview_zygote 20 0 772M  57M  53M S  0.0   2.8   0:01.94 webview_zygote32
+ 3357 u0_a22       20   0 1.1G 134M 103M S  0.0   6.7   2:01.12 com.android.systemui
+ 3344 media_rw     20   0 8.4M 3.2M 1.9M S  0.0   0.1   0:06.63 sdcard -u 1023 -g 1023 -m -w -G /data/media emulated
+ 3318 u0_a46       20   0 1.1G  91M  79M S  0.0   4.5   0:20.39 com.android.inputmethod.latin
+ 3176 u0_a26       20   0 1.0G  56M  48M S  0.0   2.7   0:00.29 com.tw.eq
+ 3156 wifi         20   0  11M 6.7M 6.0M S  0.0   0.3   0:00.39 wpa_supplicant -ip2p0 -Dnl80211 -c/data/misc/wifi/p2p_supplicant.conf -I/vendor/etc/wifi/p2p_supplicant_overlay.conf -e/data/misc/wifi/entropy.bin -N -iwlan0 -Dnl80211 -c/data/misc/wifi/wpa_supplicant.conf -I/vendor/etc/wifi/wpa_supplicant_overlay.conf -O/data/misc/wifi/sockets -g@android:wpa_wlan0
+ 3126 system       20   0 1.0G  65M  55M S  0.0   3.2   0:00.53 com.tw.bt
+ 3094 system       20   0 1.0G  81M  70M S  0.0   4.0   0:03.85 com.tw.service
+ 3000 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [xradio_wq]
+ 2444 root         RT  -2  37M 3.0M 1.5M S  0.0   0.1   0:33.00 gocsdk /dev/ttyS3 500000
+ 2144 tombstoned   20   0 4.4M 2.2M 1.9M S  0.0   0.1   0:00.02 tombstoned
+ 2108 system       20   0  10M 4.4M 3.8M S  0.0   0.2   0:00.08 gatekeeperd /data/misc/gatekeeper
+ 2082 root         20   0 5.3M 2.0M 1.7M S  0.0   0.1   0:09.24 radio_monitor
+ 2081 mediacodec   20   0  30M  11M 9.0M S  0.0   0.5   0:01.66 media.codec hw/android.hardware.media.omx@1.0-service
+ 2080 wifi         20   0 9.4M 4.2M 3.6M S  0.0   0.2   0:00.61 wificond
+ 2078 root         30  10 8.8M 3.3M 2.8M S  0.0   0.1   0:00.10 storaged
+ 2077 root         20   0  64M  20M  17M S  0.0   1.0   0:01.68 mediaserver
+ 2076 media        20   0  16M 8.5M 7.2M S  0.0   0.4   0:00.29 media.metrics diametrics
+ 2054 mediaex      20   0  44M  13M  12M S  0.0   0.6   0:00.57 media.extractor aextractor
+ 2053 media        20   0  10M 5.0M 4.3M S  0.0   0.2   0:00.10 mediadrmserver
+ 2047 keystore     20   0  11M 5.3M 4.5M S  0.0   0.2   0:00.37 keystore /data/misc/keystore
+ 2019 root         20   0  14M 4.1M 3.3M S  0.0   0.2   0:05.24 installd
+ 2017 drm          20   0  16M 9.0M 7.7M S  0.0   0.4   0:00.29 drmserver
+ 2002 cameraserver 20   0  23M  10M 8.8M S  0.0   0.5   0:00.43 cameraserver
+ 1955 root         20   0  19M 9.1M 7.9M S  0.0   0.4   0:00.34 gocsdk /dev/ttyS3 500000
+ 1953 root         20   0  12M 5.5M 4.9M S  0.0   0.2   0:00.54 rild
+ 1931 logd         30  10 6.6M 2.4M 1.9M S  0.0   0.1   0:09.92 logcatd -L -b all -v threadtime -v usec -v printable -D -f /data/misc/logd/logcat -r 1024 -n 256 --id=OPM1.171019.026
+ 1919 shell        20   0 4.3M 2.2M 1.8M S  0.0   0.1   0:00.02 sh
+ 1896 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [f_mtp]
+ 1804 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [gtp_wq]
+ 1698 root         20   0 8.6M 3.8M 3.3M S  0.0   0.1   0:00.06 thermalserviced
+ 1677 root         -2   0 4.6M 2.3M 1.9M S  0.0   0.1   0:02.24 lmkd
+ 1676 system       20   0  11M 3.8M 3.2M S  0.0   0.1   0:00.07 displayservice
+ 1675 root         20   0 8.2M 3.4M 2.9M S  0.0   0.1   0:10.13 healthd
+ 1674 root         20   0  10M 4.5M 4.0M S  0.0   0.2   0:00.41 android.hardware.wifi@1.0-service
+ 1673 system       20   0 8.2M 3.3M 2.8M S  0.0   0.1   0:00.06 android.hardware.sensors@1.0-service
+ 1657 system       20   0 7.0M 3.2M 2.7M S  0.0   0.1   0:02.23 android.hardware.memtrack@1.0-service
+ 1656 system       20   0 7.0M 3.2M 2.7M S  0.0   0.1   0:00.07 android.hardware.light@2.0-service
+ 1653 system       -3  -3  33M 5.9M 4.9M S  0.0   0.2   1:54.26 android.hardware.graphics.composer@2.1-service
+ 1649 system       20   0  11M 3.9M 3.2M S  0.0   0.1   0:06.61 android.hardware.graphics.allocator@2.0-service
+ 1625 system       20   0 8.1M 3.9M 3.4M S  0.0   0.1   0:00.07 android.hardware.gatekeeper@1.0-service
+ 1622 media        20   0  11M 5.0M 4.4M S  0.0   0.2   0:00.10 android.hardware.drm@1.0-service.widevine
+ 1615 media        20   0  12M 6.3M 5.5M S  0.0   0.3   0:00.14 android.hardware.drm@1.0-service
+ 1584 system       20   0 8.1M 3.2M 2.7M S  0.0   0.1   0:00.06 android.hardware.configstore@1.0-service
+ 1582 media        20   0 8.8M 4.0M 3.5M S  0.0   0.2   0:00.07 android.hardware.cas@1.0-service
+ 1562 cameraserver 20   0  92M  19M  16M S  0.0   0.9   0:01.61 android.hardware.camera.provider@2.4-service
+ 1559 bluetooth    20   0 7.1M 3.2M 2.7M S  0.0   0.1   0:00.06 android.hardware.bluetooth@1.0-service
+ 1551 system       20   0 7.0M 3.1M 2.6M S  0.0   0.1   0:00.14 android.hidl.allocator@1.0-service
+ 1550 root         20   0 4.7M 2.1M 1.7M S  0.0   0.1   0:00.11 ip6tables-restore --noflush -w -v
+ 1544 root         20   0 4.6M 2.2M 1.8M S  0.0   0.1   0:00.11 iptables-restore --noflush -w -v
+ 1521 root          0 -20    0    0    0 S  0.0   0.0   0:00.21 [kworker/2:1H]
+ 1520 root          0 -20    0    0    0 S  0.0   0.0   0:00.56 [kworker/3:1H]
+ 1503 root         20   0 1.0G  91M  85M S  0.0   4.5   0:06.03 zygote
+ 1426 root         20   0  12M 5.3M 4.5M S  0.0   0.2   0:19.10 vold --blkid_context=u:r:blkid:s0 --blkid_untrusted_context=u:r:blkid_untrusted:s0 --fsck_context=u:r:fsck:s0 --fsck_untrusted_context=u:r:fsck_untrusted:s0
+ 1422 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [kworker/u9:0]
+ 1398 root         20   0    0    0    0 S  0.0   0.0   0:00.05 [kauditd]
+ 1397 system       20   0 8.9M 4.9M 4.2M S  0.0   0.2   0:00.34 android.hardware.keymaster@3.0-service
+ 1359 system       20   0 5.2M 2.4M 1.9M S  0.0   0.1   0:00.03 vndservicemanager /dev/vndbinder
+ 1352 system       20   0 8.5M 4.3M 3.6M S  0.0   0.2   0:00.74 hwservicemanager
+ 1343 system       20   0 5.4M 2.6M 2.1M S  0.0   0.1   0:03.58 servicemanager
+ 1339 logd         30  10  18M 8.5M 2.0M S  0.0   0.4   0:09.96 logd
+ 1333 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [ext4-rsv-conver]
+ 1332 root         20   0    0    0    0 S  0.0   0.0   0:04.97 [jbd2/mmcblk0p1-]
+ 1328 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [ext4-rsv-conver]
+ 1327 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [jbd2/mmcblk0p9-]
+ 1326 root          0 -20    0    0    0 S  0.0   0.0   0:00.35 [kworker/0:1H]
+  982 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [ext4-rsv-conver]
+  981 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [jbd2/mmcblk0p5-]
+  979 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [ext4-rsv-conver]
+  978 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [jbd2/mmcblk0p6-]
+  977 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [kworker/1:1H]
+  929 root         20   0    0    0    0 S  0.0   0.0   0:01.07 [tve detect]
+  908 root         20   0    0    0    0 S  0.0   0.0   0:00.31 [kworker/2:2]
+  907 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [ipv6_addrconf]
+  847 root         20   0    0    0    0 S  0.0   0.0   0:25.81 [kworker/u8:3]
+  841 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kworker/1:2]
+  840 root         RT   0    0    0    0 S  0.0   0.0   0:00.00 [irq/78-sunxi-mm]
+  839 root         RT   0    0    0    0 S  0.0   0.0   0:00.00 [irq/44-sdc1 cd]
+  837 root         -2   0    0    0    0 S  0.0   0.0   0:00.00 [mmcqd/0boot1]
+  836 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [bioset]
+  835 root         -2   0    0    0    0 S  0.0   0.0   0:00.00 [mmcqd/0boot0]
+  834 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [bioset]
+  833 root         -2   0    0    0    0 S  0.0   0.0   0:19.38 [mmcqd/0]
+  832 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [bioset]
+  829 root         RT   0    0    0    0 S  0.0   0.0   0:00.00 [irq/77-sunxi-mm]
+  827 root         RT   0    0    0    0 S  0.0   0.0   0:00.00 [irq/76-sunxi-mm]
+  826 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kworker/3:2]
+  824 root         RT   0    0    0    0 S  0.0   0.0   0:00.64 [irq/75-sunxi-mm]
+  819 root         RT   0    0    0    0 S  0.0   0.0   0:00.00 [cfinteractive]
+  818 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [dm_bufio_cache]
+  759 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [car-reverse-wq]
+  675 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [tw]
+  668 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [bioset]
+  654 root         20   0    0    0    0 S  0.0   0.0   0:01.43 [kworker/3:1]
+  639 root         20   0    0    0    0 S  0.0   0.0   0:03.05 [vsync proc 0]
+  531 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [vmstat]
+  530 root         20   0    0    0    0 S  0.0   0.0   0:11.88 [kswapd0]
+  469 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kworker/2:1]
+  455 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [watchdogd]
+  444 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [cfg80211]
+  443 root         20   0    0    0    0 S  0.0   0.0   0:00.22 [kworker/1:1]
+  432 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [sys_user]
+  397 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [di_wq]
+  374 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [kblockd]
+  372 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [bioset]
+  371 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [crypto]
+  370 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kcompactd0]
+  368 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [writeback]
+  367 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [oom_reaper]
+   29 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [netns]
+   28 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kdevtmpfs]
+   27 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [kworker/3:0H]
+   25 root         20   0    0    0    0 S  0.0   0.0   0:03.83 [ksoftirqd/3]
+   24 root         RT   0    0    0    0 S  0.0   0.0   0:00.11 [migration/3]
+   23 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [cpuhp/3]
+   22 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [kworker/2:0H]
+   20 root         20   0    0    0    0 S  0.0   0.0   0:03.79 [ksoftirqd/2]
+   19 root         RT   0    0    0    0 S  0.0   0.0   0:00.10 [migration/2]
+   18 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [cpuhp/2]
+   17 root          0 -20    0    0    0 S  0.0   0.0   0:00.44 [kworker/1:0H]
+   15 root         20   0    0    0    0 S  0.0   0.0   0:12.99 [ksoftirqd/1]
+   14 root         RT   0    0    0    0 S  0.0   0.0   0:00.13 [migration/1]
+   13 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [cpuhp/1]
+   12 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [cpuhp/0]
+   11 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [lru-add-drain]
+   10 root         RT   0    0    0    0 S  0.0   0.0   0:00.39 [migration/0]
+    9 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [rcu_bh]
+    8 root         20   0    0    0    0 S  0.0   0.0   0:00.01 [rcu_sched]
+    7 root         20   0    0    0    0 S  0.0   0.0   0:11.31 [rcu_preempt]
+    5 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [kworker/0:0H]
+    4 root         20   0    0    0    0 S  0.0   0.0   0:00.78 [kworker/0:0]
+    3 root         20   0    0    0    0 S  0.0   0.0   1:21.38 [ksoftirqd/0]
+    2 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kthreadd]
+    1 root         20   0 7.8M 1.7M 1.1M S  0.0   0.0   0:03.49 init
+
+
+
+Tasks: 184 total,   1 running, 183 sleeping,   0 stopped,   0 zombie
+Mem:   2046752k total,  1959472k used,    87280k free,    51276k buffers
+Swap:   262140k total,     9252k used,   252888k free,  1056104k cached
+400%cpu  40%user   0%nice  54%sys 306%idle   0%iow   0%irq   0%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS                       
+ 8541 shell        20   0 5.3M 2.5M 2.0M R 22.8   0.1   0:00.13 top -b -n 3 -d 4
+ 2349 system       18  -2 1.2G 188M 151M S  5.7   9.4   4:19.62 system_server
+13363 u0_a17       20   0 1.1G 112M 103M S  2.8   5.5   0:03.32 com.android.vending:instant_app_installer
+ 8818 u0_a51       20   0 1.2G 158M 127M S  2.8   7.9   0:40.85 com.google.android.youtube
+ 5725 root         20   0 4.3M 2.1M 1.7M S  2.8   0.1   0:27.52 sh /system/bin/z-link.sh
+ 3056 u0_a11       20   0 1.2G 214M 164M S  2.8  10.6   4:19.62 com.google.android.gms.persistent
+ 3021 root         -2   0    0    0    0 S  2.8   0.0   3:45.88 [xradio_bh]
+ 1678 system       -2  -8  61M  12M 9.1M S  2.8   0.5   4:36.72 surfaceflinger
+ 1647 root         20   0    0    0    0 S  2.8   0.0   0:19.00 [kworker/u8:4]
+ 1630 gps          20   0  10M 4.5M 3.9M S  2.8   0.2   1:28.52 android.hardware.gnss@1.0-service
+ 1497 root         20   0  22M 4.8M 4.0M S  2.8   0.2   0:39.98 netd
+  986 root         20   0 2.3M 1.2M 972K S  2.8   0.0   2:06.22 ueventd
+  640 root         20   0    0    0    0 S  2.8   0.0   0:35.39 [vsync proc 1]
+    6 root         20   0    0    0    0 S  2.8   0.0   0:21.50 [kworker/u8:0]
+28157 mdnsr        20   0 2.1M 892K 636K S  0.0   0.0   0:00.04 mdnsd
+28130 shell        20   0  22M 1.0M 904K S  0.0   0.0   0:00.35 adbd --root_seclabel=u:r:su:s0
+23571 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kworker/0:2]
+32634 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kworker/0:1]
+23717 audioserver  20   0  27M  11M  10M S  0.0   0.5   0:00.44 audioserver
+23716 audioserver  20   0  14M 7.1M 6.0M S  0.0   0.3   0:00.19 android.hardware.audio@2.0-service
+ 6333 u0_a66       10 -10 6.1M 3.3M 2.6M S  0.0   0.1   0:00.18 bash -l
+ 4105 u0_a66       20   0 1.1G 163M 114M S  0.0   8.1   0:35.30 com.termux
+20090 system       20   0 1.0G  49M  43M S  0.0   2.4   0:00.17 com.android.keychain
+ 7991 u0_a17       20   0 1.1G  98M  91M S  0.0   4.8   0:03.89 com.android.vending:recovery_mode
+23785 root         20   0    0    0    0 S  0.0   0.0   0:08.79 [kworker/u8:7]
+22056 root         20   0    0    0    0 S  0.0   0.0   0:14.98 [kworker/u8:6]
+10946 u0_a12       20   0 1.0G  87M  78M S  0.0   4.3   0:08.01 com.google.android.packageinstaller
+32565 u0_i3        20   0 1.1G 133M 115M S  0.0   6.6   0:20.93 com.android.chrome:sandboxed
+32108 u0_a42       20   0 1.1G 107M  98M S  0.0   5.3   0:31.61 com.android.chrome:privileged_process0
+21763 u0_a30       20   0 1.2G 143M 125M S  0.0   7.1   0:13.44 com.google.android.apps.maps
+21489 u0_a7        20   0 1.0G  74M  66M S  0.0   3.6   0:12.97 android.process.media
+20687 u0_a5        20   0 1.0G  53M  48M S  0.0   2.6   0:00.38 com.android.defcontainer
+13643 bluetooth    20   0 1.0G  65M  58M S  0.0   3.2   0:00.29 com.android.bluetooth
+ 9780 u0_a11       20   0 1.2G 153M 136M S  0.0   7.6   0:14.41 com.google.android.gms.ui
+ 8811 root          0 -20    0    0    0 S  0.0   0.0   0:00.06 [kworker/u9:1]
+ 7507 system       20   0 1.0G  61M  55M S  0.0   3.0   0:00.26 com.tw.coreservice
+ 6564 u0_a17       20   0 1.1G 127M 115M S  0.0   6.3   0:54.24 com.android.vending:background
+ 6008 system       20   0 1.0G  68M  60M S  0.0   3.4   0:00.94 com.tw.core
+ 5925 system       10 -10 1.1G 132M 109M S  0.0   6.6   0:45.31 com.android.settings
+ 5591 u0_a55       20   0 1.0G  70M  64M S  0.0   3.4   0:01.51 com.alensw.PicFolder:service
+ 5570 u0_a55       20   0 4.3M 1.0M 716K S  0.0   0.0   0:00.04 daemon -p com.alensw.PicFolder -s com.alensw.service.CoreService -t 120000
+ 5390 u0_a55       20   0 1.0G  81M  70M S  0.0   4.0   0:14.05 com.alensw.PicFolder:core
+ 5212 u0_a11       20   0 1.0G  64M  57M S  0.0   3.1   0:01.50 com.google.process.gapps
+ 4819 u0_a11       20   0 1.4G 205M 167M S  0.0  10.2   1:39.40 com.google.android.gms
+ 4584 u0_a29       20   0 1.0G  81M  68M S  0.0   4.0   0:01.19 com.tw.radio
+ 3905 system       20   0 1.0G  66M  59M S  0.0   3.2   0:00.71 com.abupdate.fota_demo_iot
+ 3841 u0_a42       20   0 1.2G 200M 159M S  0.0  10.0   2:42.33 com.android.chrome
+ 3673 u0_a11       20   0 1.0G  59M  53M S  0.0   2.9   0:02.35 com.google.process.gservices
+ 3637 u0_a14       20   0 1.2G 156M 102M S  0.0   7.7   0:59.33 com.dofun.variety
+ 3600 radio        20   0 1.0G  79M  71M S  0.0   3.9   0:01.47 com.android.phone
+ 3400 webview_zygote 20 0 772M  57M  53M S  0.0   2.8   0:01.94 webview_zygote32
+ 3357 u0_a22       20   0 1.1G 134M 103M S  0.0   6.7   2:01.12 com.android.systemui
+ 3344 media_rw     20   0 8.4M 3.2M 1.9M S  0.0   0.1   0:06.63 sdcard -u 1023 -g 1023 -m -w -G /data/media emulated
+ 3318 u0_a46       20   0 1.1G  91M  79M S  0.0   4.5   0:20.39 com.android.inputmethod.latin
+ 3176 u0_a26       20   0 1.0G  56M  48M S  0.0   2.7   0:00.29 com.tw.eq
+ 3156 wifi         20   0  11M 6.7M 6.0M S  0.0   0.3   0:00.39 wpa_supplicant -ip2p0 -Dnl80211 -c/data/misc/wifi/p2p_supplicant.conf -I/vendor/etc/wifi/p2p_supplicant_overlay.conf -e/data/misc/wifi/entropy.bin -N -iwlan0 -Dnl80211 -c/data/misc/wifi/wpa_supplicant.conf -I/vendor/etc/wifi/wpa_supplicant_overlay.conf -O/data/misc/wifi/sockets -g@android:wpa_wlan0
+ 3126 system       20   0 1.0G  65M  55M S  0.0   3.2   0:00.53 com.tw.bt
+ 3094 system       20   0 1.0G  81M  70M S  0.0   4.0   0:03.85 com.tw.service
+ 3000 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [xradio_wq]
+ 2444 root         RT  -2  37M 3.0M 1.5M S  0.0   0.1   0:33.00 gocsdk /dev/ttyS3 500000
+ 2144 tombstoned   20   0 4.4M 2.2M 1.9M S  0.0   0.1   0:00.02 tombstoned
+ 2108 system       20   0  10M 4.4M 3.8M S  0.0   0.2   0:00.08 gatekeeperd /data/misc/gatekeeper
+ 2082 root         20   0 5.3M 2.0M 1.7M S  0.0   0.1   0:09.24 radio_monitor
+ 2081 mediacodec   20   0  30M  11M 9.0M S  0.0   0.5   0:01.66 media.codec hw/android.hardware.media.omx@1.0-service
+ 2080 wifi         20   0 9.4M 4.2M 3.6M S  0.0   0.2   0:00.61 wificond
+ 2078 root         30  10 8.8M 3.3M 2.8M S  0.0   0.1   0:00.10 storaged
+ 2077 root         20   0  64M  20M  17M S  0.0   1.0   0:01.68 mediaserver
+ 2076 media        20   0  16M 8.5M 7.2M S  0.0   0.4   0:00.29 media.metrics diametrics
+ 2054 mediaex      20   0  44M  13M  12M S  0.0   0.6   0:00.57 media.extractor aextractor
+ 2053 media        20   0  10M 5.0M 4.3M S  0.0   0.2   0:00.10 mediadrmserver
+ 2047 keystore     20   0  11M 5.3M 4.5M S  0.0   0.2   0:00.37 keystore /data/misc/keystore
+ 2019 root         20   0  14M 4.1M 3.3M S  0.0   0.2   0:05.24 installd
+ 2017 drm          20   0  16M 9.0M 7.7M S  0.0   0.4   0:00.29 drmserver
+ 2002 cameraserver 20   0  23M  10M 8.8M S  0.0   0.5   0:00.43 cameraserver
+ 1955 root         20   0  19M 9.1M 7.9M S  0.0   0.4   0:00.34 gocsdk /dev/ttyS3 500000
+ 1953 root         20   0  12M 5.5M 4.9M S  0.0   0.2   0:00.54 rild
+ 1931 logd         30  10 6.6M 2.4M 1.9M S  0.0   0.1   0:09.92 logcatd -L -b all -v threadtime -v usec -v printable -D -f /data/misc/logd/logcat -r 1024 -n 256 --id=OPM1.171019.026
+ 1919 shell        20   0 4.3M 2.2M 1.8M S  0.0   0.1   0:00.02 sh
+ 1896 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [f_mtp]
+ 1804 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [gtp_wq]
+ 1698 root         20   0 8.6M 3.8M 3.3M S  0.0   0.1   0:00.06 thermalserviced
+ 1677 root         -2   0 4.6M 2.3M 1.9M S  0.0   0.1   0:02.24 lmkd
+ 1676 system       20   0  11M 3.8M 3.2M S  0.0   0.1   0:00.07 displayservice
+ 1675 root         20   0 8.2M 3.4M 2.9M S  0.0   0.1   0:10.13 healthd
+ 1674 root         20   0  10M 4.5M 4.0M S  0.0   0.2   0:00.41 android.hardware.wifi@1.0-service
+ 1673 system       20   0 8.2M 3.3M 2.8M S  0.0   0.1   0:00.06 android.hardware.sensors@1.0-service
+ 1657 system       20   0 7.0M 3.2M 2.7M S  0.0   0.1   0:02.23 android.hardware.memtrack@1.0-service
+ 1656 system       20   0 7.0M 3.2M 2.7M S  0.0   0.1   0:00.07 android.hardware.light@2.0-service
+ 1653 system       -3  -3  33M 5.9M 4.9M S  0.0   0.2   1:54.26 android.hardware.graphics.composer@2.1-service
+ 1649 system       20   0  11M 3.9M 3.2M S  0.0   0.1   0:06.61 android.hardware.graphics.allocator@2.0-service
+ 1625 system       20   0 8.1M 3.9M 3.4M S  0.0   0.1   0:00.07 android.hardware.gatekeeper@1.0-service
+ 1622 media        20   0  11M 5.0M 4.4M S  0.0   0.2   0:00.10 android.hardware.drm@1.0-service.widevine
+ 1615 media        20   0  12M 6.3M 5.5M S  0.0   0.3   0:00.14 android.hardware.drm@1.0-service
+ 1584 system       20   0 8.1M 3.2M 2.7M S  0.0   0.1   0:00.06 android.hardware.configstore@1.0-service
+ 1582 media        20   0 8.8M 4.0M 3.5M S  0.0   0.2   0:00.07 android.hardware.cas@1.0-service
+ 1562 cameraserver 20   0  92M  19M  16M S  0.0   0.9   0:01.61 android.hardware.camera.provider@2.4-service
+ 1559 bluetooth    20   0 7.1M 3.2M 2.7M S  0.0   0.1   0:00.06 android.hardware.bluetooth@1.0-service
+ 1551 system       20   0 7.0M 3.1M 2.6M S  0.0   0.1   0:00.14 android.hidl.allocator@1.0-service
+ 1550 root         20   0 4.7M 2.1M 1.7M S  0.0   0.1   0:00.11 ip6tables-restore --noflush -w -v
+ 1544 root         20   0 4.6M 2.2M 1.8M S  0.0   0.1   0:00.11 iptables-restore --noflush -w -v
+ 1521 root          0 -20    0    0    0 S  0.0   0.0   0:00.21 [kworker/2:1H]
+ 1520 root          0 -20    0    0    0 S  0.0   0.0   0:00.56 [kworker/3:1H]
+ 1503 root         20   0 1.0G  91M  85M S  0.0   4.5   0:06.03 zygote
+ 1426 root         20   0  12M 5.3M 4.5M S  0.0   0.2   0:19.10 vold --blkid_context=u:r:blkid:s0 --blkid_untrusted_context=u:r:blkid_untrusted:s0 --fsck_context=u:r:fsck:s0 --fsck_untrusted_context=u:r:fsck_untrusted:s0
+ 1422 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [kworker/u9:0]
+ 1398 root         20   0    0    0    0 S  0.0   0.0   0:00.05 [kauditd]
+ 1397 system       20   0 8.9M 4.9M 4.2M S  0.0   0.2   0:00.34 android.hardware.keymaster@3.0-service
+ 1359 system       20   0 5.2M 2.4M 1.9M S  0.0   0.1   0:00.03 vndservicemanager /dev/vndbinder
+ 1352 system       20   0 8.5M 4.3M 3.6M S  0.0   0.2   0:00.74 hwservicemanager
+ 1343 system       20   0 5.4M 2.6M 2.1M S  0.0   0.1   0:03.58 servicemanager
+ 1339 logd         30  10  18M 8.5M 2.0M S  0.0   0.4   0:09.96 logd
+ 1333 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [ext4-rsv-conver]
+ 1332 root         20   0    0    0    0 S  0.0   0.0   0:04.97 [jbd2/mmcblk0p1-]
+ 1328 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [ext4-rsv-conver]
+ 1327 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [jbd2/mmcblk0p9-]
+ 1326 root          0 -20    0    0    0 S  0.0   0.0   0:00.35 [kworker/0:1H]
+  982 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [ext4-rsv-conver]
+  981 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [jbd2/mmcblk0p5-]
+  979 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [ext4-rsv-conver]
+  978 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [jbd2/mmcblk0p6-]
+  977 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [kworker/1:1H]
+  929 root         20   0    0    0    0 S  0.0   0.0   0:01.07 [tve detect]
+  908 root         20   0    0    0    0 S  0.0   0.0   0:00.31 [kworker/2:2]
+  907 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [ipv6_addrconf]
+  847 root         20   0    0    0    0 S  0.0   0.0   0:25.81 [kworker/u8:3]
+  841 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kworker/1:2]
+  840 root         RT   0    0    0    0 S  0.0   0.0   0:00.00 [irq/78-sunxi-mm]
+  839 root         RT   0    0    0    0 S  0.0   0.0   0:00.00 [irq/44-sdc1 cd]
+  837 root         -2   0    0    0    0 S  0.0   0.0   0:00.00 [mmcqd/0boot1]
+  836 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [bioset]
+  835 root         -2   0    0    0    0 S  0.0   0.0   0:00.00 [mmcqd/0boot0]
+  834 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [bioset]
+  833 root         -2   0    0    0    0 S  0.0   0.0   0:19.38 [mmcqd/0]
+  832 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [bioset]
+  829 root         RT   0    0    0    0 S  0.0   0.0   0:00.00 [irq/77-sunxi-mm]
+  827 root         RT   0    0    0    0 S  0.0   0.0   0:00.00 [irq/76-sunxi-mm]
+  826 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kworker/3:2]
+  824 root         RT   0    0    0    0 S  0.0   0.0   0:00.64 [irq/75-sunxi-mm]
+  819 root         RT   0    0    0    0 S  0.0   0.0   0:00.00 [cfinteractive]
+  818 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [dm_bufio_cache]
+  759 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [car-reverse-wq]
+  675 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [tw]
+  668 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [bioset]
+  654 root         20   0    0    0    0 S  0.0   0.0   0:01.43 [kworker/3:1]
+  639 root         20   0    0    0    0 S  0.0   0.0   0:03.05 [vsync proc 0]
+  531 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [vmstat]
+  530 root         20   0    0    0    0 S  0.0   0.0   0:11.88 [kswapd0]
+  469 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kworker/2:1]
+  455 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [watchdogd]
+  444 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [cfg80211]
+  443 root         20   0    0    0    0 S  0.0   0.0   0:00.22 [kworker/1:1]
+  432 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [sys_user]
+  397 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [di_wq]
+  374 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [kblockd]
+  372 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [bioset]
+  371 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [crypto]
+  370 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kcompactd0]
+  368 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [writeback]
+  367 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [oom_reaper]
+   29 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [netns]
+   28 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kdevtmpfs]
+   27 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [kworker/3:0H]
+   25 root         20   0    0    0    0 S  0.0   0.0   0:03.83 [ksoftirqd/3]
+   24 root         RT   0    0    0    0 S  0.0   0.0   0:00.11 [migration/3]
+   23 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [cpuhp/3]
+   22 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [kworker/2:0H]
+   20 root         20   0    0    0    0 S  0.0   0.0   0:03.79 [ksoftirqd/2]
+   19 root         RT   0    0    0    0 S  0.0   0.0   0:00.10 [migration/2]
+   18 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [cpuhp/2]
+   17 root          0 -20    0    0    0 S  0.0   0.0   0:00.44 [kworker/1:0H]
+   15 root         20   0    0    0    0 S  0.0   0.0   0:12.99 [ksoftirqd/1]
+   14 root         RT   0    0    0    0 S  0.0   0.0   0:00.13 [migration/1]
+   13 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [cpuhp/1]
+   12 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [cpuhp/0]
+   11 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [lru-add-drain]
+   10 root         RT   0    0    0    0 S  0.0   0.0   0:00.39 [migration/0]
+    9 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [rcu_bh]
+    8 root         20   0    0    0    0 S  0.0   0.0   0:00.01 [rcu_sched]
+    7 root         20   0    0    0    0 S  0.0   0.0   0:11.31 [rcu_preempt]
+    5 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [kworker/0:0H]
+    4 root         20   0    0    0    0 S  0.0   0.0   0:00.78 [kworker/0:0]
+    3 root         20   0    0    0    0 S  0.0   0.0   1:21.38 [ksoftirqd/0]
+    2 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kthreadd]
+    1 root         20   0 7.8M 1.7M 1.1M S  0.0   0.0   0:03.49 init
+
+
+
+Tasks: 184 total,   1 running, 183 sleeping,   0 stopped,   0 zombie
+Mem:   2046752k total,  1960676k used,    86076k free,    51284k buffers
+Swap:   262140k total,     9252k used,   252888k free,  1056108k cached
+400%cpu  40%user   0%nice  54%sys 306%idle   0%iow   0%irq   0%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS                       
+ 8541 shell        20   0 5.3M 2.5M 2.0M R 22.8   0.1   0:00.13 top -b -n 3 -d 4
+ 2349 system       18  -2 1.2G 188M 151M S  5.7   9.4   4:19.62 system_server
+13363 u0_a17       20   0 1.1G 112M 103M S  2.8   5.5   0:03.32 com.android.vending:instant_app_installer
+ 8818 u0_a51       20   0 1.2G 158M 127M S  2.8   7.9   0:40.85 com.google.android.youtube
+ 5725 root         20   0 4.3M 2.1M 1.7M S  2.8   0.1   0:27.52 sh /system/bin/z-link.sh
+ 3056 u0_a11       20   0 1.2G 214M 164M S  2.8  10.6   4:19.62 com.google.android.gms.persistent
+ 3021 root         -2   0    0    0    0 S  2.8   0.0   3:45.88 [xradio_bh]
+ 1678 system       -2  -8  61M  12M 9.1M S  2.8   0.5   4:36.72 surfaceflinger
+ 1647 root         20   0    0    0    0 S  2.8   0.0   0:19.00 [kworker/u8:4]
+ 1630 gps          20   0  10M 4.5M 3.9M S  2.8   0.2   1:28.52 android.hardware.gnss@1.0-service
+ 1497 root         20   0  22M 4.8M 4.0M S  2.8   0.2   0:39.98 netd
+  986 root         20   0 2.3M 1.2M 972K S  2.8   0.0   2:06.22 ueventd
+  640 root         20   0    0    0    0 S  2.8   0.0   0:35.39 [vsync proc 1]
+    6 root         20   0    0    0    0 S  2.8   0.0   0:21.50 [kworker/u8:0]
+28157 mdnsr        20   0 2.1M 892K 636K S  0.0   0.0   0:00.04 mdnsd
+28130 shell        20   0  22M 1.0M 904K S  0.0   0.0   0:00.35 adbd --root_seclabel=u:r:su:s0
+23571 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kworker/0:2]
+32634 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kworker/0:1]
+23717 audioserver  20   0  27M  11M  10M S  0.0   0.5   0:00.44 audioserver
+23716 audioserver  20   0  14M 7.1M 6.0M S  0.0   0.3   0:00.19 android.hardware.audio@2.0-service
+ 6333 u0_a66       10 -10 6.1M 3.3M 2.6M S  0.0   0.1   0:00.18 bash -l
+ 4105 u0_a66       20   0 1.1G 163M 114M S  0.0   8.1   0:35.30 com.termux
+20090 system       20   0 1.0G  49M  43M S  0.0   2.4   0:00.17 com.android.keychain
+ 7991 u0_a17       20   0 1.1G  98M  91M S  0.0   4.8   0:03.89 com.android.vending:recovery_mode
+23785 root         20   0    0    0    0 S  0.0   0.0   0:08.79 [kworker/u8:7]
+22056 root         20   0    0    0    0 S  0.0   0.0   0:14.98 [kworker/u8:6]
+10946 u0_a12       20   0 1.0G  87M  78M S  0.0   4.3   0:08.01 com.google.android.packageinstaller
+32565 u0_i3        20   0 1.1G 133M 115M S  0.0   6.6   0:20.93 com.android.chrome:sandboxed
+32108 u0_a42       20   0 1.1G 107M  98M S  0.0   5.3   0:31.61 com.android.chrome:privileged_process0
+21763 u0_a30       20   0 1.2G 143M 125M S  0.0   7.1   0:13.44 com.google.android.apps.maps
+21489 u0_a7        20   0 1.0G  74M  66M S  0.0   3.6   0:12.97 android.process.media
+20687 u0_a5        20   0 1.0G  53M  48M S  0.0   2.6   0:00.38 com.android.defcontainer
+13643 bluetooth    20   0 1.0G  65M  58M S  0.0   3.2   0:00.29 com.android.bluetooth
+ 9780 u0_a11       20   0 1.2G 153M 136M S  0.0   7.6   0:14.41 com.google.android.gms.ui
+ 8811 root          0 -20    0    0    0 S  0.0   0.0   0:00.06 [kworker/u9:1]
+ 7507 system       20   0 1.0G  61M  55M S  0.0   3.0   0:00.26 com.tw.coreservice
+ 6564 u0_a17       20   0 1.1G 127M 115M S  0.0   6.3   0:54.24 com.android.vending:background
+ 6008 system       20   0 1.0G  68M  60M S  0.0   3.4   0:00.94 com.tw.core
+ 5925 system       10 -10 1.1G 132M 109M S  0.0   6.6   0:45.31 com.android.settings
+ 5591 u0_a55       20   0 1.0G  70M  64M S  0.0   3.4   0:01.51 com.alensw.PicFolder:service
+ 5570 u0_a55       20   0 4.3M 1.0M 716K S  0.0   0.0   0:00.04 daemon -p com.alensw.PicFolder -s com.alensw.service.CoreService -t 120000
+ 5390 u0_a55       20   0 1.0G  81M  70M S  0.0   4.0   0:14.05 com.alensw.PicFolder:core
+ 5212 u0_a11       20   0 1.0G  64M  57M S  0.0   3.1   0:01.50 com.google.process.gapps
+ 4819 u0_a11       20   0 1.4G 205M 167M S  0.0  10.2   1:39.40 com.google.android.gms
+ 4584 u0_a29       20   0 1.0G  81M  68M S  0.0   4.0   0:01.19 com.tw.radio
+ 3905 system       20   0 1.0G  66M  59M S  0.0   3.2   0:00.71 com.abupdate.fota_demo_iot
+ 3841 u0_a42       20   0 1.2G 200M 159M S  0.0  10.0   2:42.33 com.android.chrome
+ 3673 u0_a11       20   0 1.0G  59M  53M S  0.0   2.9   0:02.35 com.google.process.gservices
+ 3637 u0_a14       20   0 1.2G 156M 102M S  0.0   7.7   0:59.33 com.dofun.variety
+ 3600 radio        20   0 1.0G  79M  71M S  0.0   3.9   0:01.47 com.android.phone
+ 3400 webview_zygote 20 0 772M  57M  53M S  0.0   2.8   0:01.94 webview_zygote32
+ 3357 u0_a22       20   0 1.1G 134M 103M S  0.0   6.7   2:01.12 com.android.systemui
+ 3344 media_rw     20   0 8.4M 3.2M 1.9M S  0.0   0.1   0:06.63 sdcard -u 1023 -g 1023 -m -w -G /data/media emulated
+ 3318 u0_a46       20   0 1.1G  91M  79M S  0.0   4.5   0:20.39 com.android.inputmethod.latin
+ 3176 u0_a26       20   0 1.0G  56M  48M S  0.0   2.7   0:00.29 com.tw.eq
+ 3156 wifi         20   0  11M 6.7M 6.0M S  0.0   0.3   0:00.39 wpa_supplicant -ip2p0 -Dnl80211 -c/data/misc/wifi/p2p_supplicant.conf -I/vendor/etc/wifi/p2p_supplicant_overlay.conf -e/data/misc/wifi/entropy.bin -N -iwlan0 -Dnl80211 -c/data/misc/wifi/wpa_supplicant.conf -I/vendor/etc/wifi/wpa_supplicant_overlay.conf -O/data/misc/wifi/sockets -g@android:wpa_wlan0
+ 3126 system       20   0 1.0G  65M  55M S  0.0   3.2   0:00.53 com.tw.bt
+ 3094 system       20   0 1.0G  81M  70M S  0.0   4.0   0:03.85 com.tw.service
+ 3000 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [xradio_wq]
+ 2444 root         RT  -2  37M 3.0M 1.5M S  0.0   0.1   0:33.00 gocsdk /dev/ttyS3 500000
+ 2144 tombstoned   20   0 4.4M 2.2M 1.9M S  0.0   0.1   0:00.02 tombstoned
+ 2108 system       20   0  10M 4.4M 3.8M S  0.0   0.2   0:00.08 gatekeeperd /data/misc/gatekeeper
+ 2082 root         20   0 5.3M 2.0M 1.7M S  0.0   0.1   0:09.24 radio_monitor
+ 2081 mediacodec   20   0  30M  11M 9.0M S  0.0   0.5   0:01.66 media.codec hw/android.hardware.media.omx@1.0-service
+ 2080 wifi         20   0 9.4M 4.2M 3.6M S  0.0   0.2   0:00.61 wificond
+ 2078 root         30  10 8.8M 3.3M 2.8M S  0.0   0.1   0:00.10 storaged
+ 2077 root         20   0  64M  20M  17M S  0.0   1.0   0:01.68 mediaserver
+ 2076 media        20   0  16M 8.5M 7.2M S  0.0   0.4   0:00.29 media.metrics diametrics
+ 2054 mediaex      20   0  44M  13M  12M S  0.0   0.6   0:00.57 media.extractor aextractor
+ 2053 media        20   0  10M 5.0M 4.3M S  0.0   0.2   0:00.10 mediadrmserver
+ 2047 keystore     20   0  11M 5.3M 4.5M S  0.0   0.2   0:00.37 keystore /data/misc/keystore
+ 2019 root         20   0  14M 4.1M 3.3M S  0.0   0.2   0:05.24 installd
+ 2017 drm          20   0  16M 9.0M 7.7M S  0.0   0.4   0:00.29 drmserver
+ 2002 cameraserver 20   0  23M  10M 8.8M S  0.0   0.5   0:00.43 cameraserver
+ 1955 root         20   0  19M 9.1M 7.9M S  0.0   0.4   0:00.34 gocsdk /dev/ttyS3 500000
+ 1953 root         20   0  12M 5.5M 4.9M S  0.0   0.2   0:00.54 rild
+ 1931 logd         30  10 6.6M 2.4M 1.9M S  0.0   0.1   0:09.92 logcatd -L -b all -v threadtime -v usec -v printable -D -f /data/misc/logd/logcat -r 1024 -n 256 --id=OPM1.171019.026
+ 1919 shell        20   0 4.3M 2.2M 1.8M S  0.0   0.1   0:00.02 sh
+ 1896 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [f_mtp]
+ 1804 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [gtp_wq]
+ 1698 root         20   0 8.6M 3.8M 3.3M S  0.0   0.1   0:00.06 thermalserviced
+ 1677 root         -2   0 4.6M 2.3M 1.9M S  0.0   0.1   0:02.24 lmkd
+ 1676 system       20   0  11M 3.8M 3.2M S  0.0   0.1   0:00.07 displayservice
+ 1675 root         20   0 8.2M 3.4M 2.9M S  0.0   0.1   0:10.13 healthd
+ 1674 root         20   0  10M 4.5M 4.0M S  0.0   0.2   0:00.41 android.hardware.wifi@1.0-service
+ 1673 system       20   0 8.2M 3.3M 2.8M S  0.0   0.1   0:00.06 android.hardware.sensors@1.0-service
+ 1657 system       20   0 7.0M 3.2M 2.7M S  0.0   0.1   0:02.23 android.hardware.memtrack@1.0-service
+ 1656 system       20   0 7.0M 3.2M 2.7M S  0.0   0.1   0:00.07 android.hardware.light@2.0-service
+ 1653 system       -3  -3  33M 5.9M 4.9M S  0.0   0.2   1:54.26 android.hardware.graphics.composer@2.1-service
+ 1649 system       20   0  11M 3.9M 3.2M S  0.0   0.1   0:06.61 android.hardware.graphics.allocator@2.0-service
+ 1625 system       20   0 8.1M 3.9M 3.4M S  0.0   0.1   0:00.07 android.hardware.gatekeeper@1.0-service
+ 1622 media        20   0  11M 5.0M 4.4M S  0.0   0.2   0:00.10 android.hardware.drm@1.0-service.widevine
+ 1615 media        20   0  12M 6.3M 5.5M S  0.0   0.3   0:00.14 android.hardware.drm@1.0-service
+ 1584 system       20   0 8.1M 3.2M 2.7M S  0.0   0.1   0:00.06 android.hardware.configstore@1.0-service
+ 1582 media        20   0 8.8M 4.0M 3.5M S  0.0   0.2   0:00.07 android.hardware.cas@1.0-service
+ 1562 cameraserver 20   0  92M  19M  16M S  0.0   0.9   0:01.61 android.hardware.camera.provider@2.4-service
+ 1559 bluetooth    20   0 7.1M 3.2M 2.7M S  0.0   0.1   0:00.06 android.hardware.bluetooth@1.0-service
+ 1551 system       20   0 7.0M 3.1M 2.6M S  0.0   0.1   0:00.14 android.hidl.allocator@1.0-service
+ 1550 root         20   0 4.7M 2.1M 1.7M S  0.0   0.1   0:00.11 ip6tables-restore --noflush -w -v
+ 1544 root         20   0 4.6M 2.2M 1.8M S  0.0   0.1   0:00.11 iptables-restore --noflush -w -v
+ 1521 root          0 -20    0    0    0 S  0.0   0.0   0:00.21 [kworker/2:1H]
+ 1520 root          0 -20    0    0    0 S  0.0   0.0   0:00.56 [kworker/3:1H]
+ 1503 root         20   0 1.0G  91M  85M S  0.0   4.5   0:06.03 zygote
+ 1426 root         20   0  12M 5.3M 4.5M S  0.0   0.2   0:19.10 vold --blkid_context=u:r:blkid:s0 --blkid_untrusted_context=u:r:blkid_untrusted:s0 --fsck_context=u:r:fsck:s0 --fsck_untrusted_context=u:r:fsck_untrusted:s0
+ 1422 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [kworker/u9:0]
+ 1398 root         20   0    0    0    0 S  0.0   0.0   0:00.05 [kauditd]
+ 1397 system       20   0 8.9M 4.9M 4.2M S  0.0   0.2   0:00.34 android.hardware.keymaster@3.0-service
+ 1359 system       20   0 5.2M 2.4M 1.9M S  0.0   0.1   0:00.03 vndservicemanager /dev/vndbinder
+ 1352 system       20   0 8.5M 4.3M 3.6M S  0.0   0.2   0:00.74 hwservicemanager
+ 1343 system       20   0 5.4M 2.6M 2.1M S  0.0   0.1   0:03.58 servicemanager
+ 1339 logd         30  10  18M 8.5M 2.0M S  0.0   0.4   0:09.96 logd
+ 1333 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [ext4-rsv-conver]
+ 1332 root         20   0    0    0    0 S  0.0   0.0   0:04.97 [jbd2/mmcblk0p1-]
+ 1328 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [ext4-rsv-conver]
+ 1327 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [jbd2/mmcblk0p9-]
+ 1326 root          0 -20    0    0    0 S  0.0   0.0   0:00.35 [kworker/0:1H]
+  982 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [ext4-rsv-conver]
+  981 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [jbd2/mmcblk0p5-]
+  979 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [ext4-rsv-conver]
+  978 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [jbd2/mmcblk0p6-]
+  977 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [kworker/1:1H]
+  929 root         20   0    0    0    0 S  0.0   0.0   0:01.07 [tve detect]
+  908 root         20   0    0    0    0 S  0.0   0.0   0:00.31 [kworker/2:2]
+  907 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [ipv6_addrconf]
+  847 root         20   0    0    0    0 S  0.0   0.0   0:25.81 [kworker/u8:3]
+  841 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kworker/1:2]
+  840 root         RT   0    0    0    0 S  0.0   0.0   0:00.00 [irq/78-sunxi-mm]
+  839 root         RT   0    0    0    0 S  0.0   0.0   0:00.00 [irq/44-sdc1 cd]
+  837 root         -2   0    0    0    0 S  0.0   0.0   0:00.00 [mmcqd/0boot1]
+  836 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [bioset]
+  835 root         -2   0    0    0    0 S  0.0   0.0   0:00.00 [mmcqd/0boot0]
+  834 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [bioset]
+  833 root         -2   0    0    0    0 S  0.0   0.0   0:19.38 [mmcqd/0]
+  832 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [bioset]
+  829 root         RT   0    0    0    0 S  0.0   0.0   0:00.00 [irq/77-sunxi-mm]
+  827 root         RT   0    0    0    0 S  0.0   0.0   0:00.00 [irq/76-sunxi-mm]
+  826 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kworker/3:2]
+  824 root         RT   0    0    0    0 S  0.0   0.0   0:00.64 [irq/75-sunxi-mm]
+  819 root         RT   0    0    0    0 S  0.0   0.0   0:00.00 [cfinteractive]
+  818 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [dm_bufio_cache]
+  759 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [car-reverse-wq]
+  675 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [tw]
+  668 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [bioset]
+  654 root         20   0    0    0    0 S  0.0   0.0   0:01.43 [kworker/3:1]
+  639 root         20   0    0    0    0 S  0.0   0.0   0:03.05 [vsync proc 0]
+  531 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [vmstat]
+  530 root         20   0    0    0    0 S  0.0   0.0   0:11.88 [kswapd0]
+  469 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kworker/2:1]
+  455 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [watchdogd]
+  444 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [cfg80211]
+  443 root         20   0    0    0    0 S  0.0   0.0   0:00.22 [kworker/1:1]
+  432 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [sys_user]
+  397 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [di_wq]
+  374 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [kblockd]
+  372 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [bioset]
+  371 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [crypto]
+  370 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kcompactd0]
+  368 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [writeback]
+  367 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [oom_reaper]
+   29 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [netns]
+   28 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kdevtmpfs]
+   27 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [kworker/3:0H]
+   25 root         20   0    0    0    0 S  0.0   0.0   0:03.83 [ksoftirqd/3]
+   24 root         RT   0    0    0    0 S  0.0   0.0   0:00.11 [migration/3]
+   23 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [cpuhp/3]
+   22 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [kworker/2:0H]
+   20 root         20   0    0    0    0 S  0.0   0.0   0:03.79 [ksoftirqd/2]
+   19 root         RT   0    0    0    0 S  0.0   0.0   0:00.10 [migration/2]
+   18 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [cpuhp/2]
+   17 root          0 -20    0    0    0 S  0.0   0.0   0:00.44 [kworker/1:0H]
+   15 root         20   0    0    0    0 S  0.0   0.0   0:12.99 [ksoftirqd/1]
+   14 root         RT   0    0    0    0 S  0.0   0.0   0:00.13 [migration/1]
+   13 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [cpuhp/1]
+   12 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [cpuhp/0]
+   11 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [lru-add-drain]
+   10 root         RT   0    0    0    0 S  0.0   0.0   0:00.39 [migration/0]
+    9 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [rcu_bh]
+    8 root         20   0    0    0    0 S  0.0   0.0   0:00.01 [rcu_sched]
+    7 root         20   0    0    0    0 S  0.0   0.0   0:11.31 [rcu_preempt]
+    5 root          0 -20    0    0    0 S  0.0   0.0   0:00.00 [kworker/0:0H]
+    4 root         20   0    0    0    0 S  0.0   0.0   0:00.78 [kworker/0:0]
+    3 root         20   0    0    0    0 S  0.0   0.0   1:21.38 [ksoftirqd/0]
+    2 root         20   0    0    0    0 S  0.0   0.0   0:00.00 [kthreadd]
+    1 root         20   0 7.8M 1.7M 1.1M S  0.0   0.0   0:03.49 init

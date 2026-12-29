@@ -1,13 +1,9 @@
-# Signing key and password: back these up somewhere private, never here
+# Signing key and password: back these up somewhere private, never in a public repository
 .private/
 *.jks
 *.keystore
 
-# Build output
+# Build output (the finished app is in release/)
 build/
-*.apk
-
-# Device logs (contain hardware addresses and other identifiers)
-audit/
 
 .DS_Store

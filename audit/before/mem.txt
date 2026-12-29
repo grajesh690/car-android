@@ -1,0 +1,44 @@
+MemTotal:        2046752 kB
+MemFree:          102096 kB
+MemAvailable:    1150244 kB
+Buffers:           51232 kB
+Cached:          1055816 kB
+SwapCached:         1052 kB
+Active:           824324 kB
+Inactive:         834160 kB
+Active(anon):     273636 kB
+Inactive(anon):   307548 kB
+Active(file):     550688 kB
+Inactive(file):   526612 kB
+Unevictable:       27680 kB
+Mlocked:           25332 kB
+HighTotal:       1449984 kB
+HighFree:          30164 kB
+LowTotal:         596768 kB
+LowFree:           71932 kB
+SwapTotal:        262140 kB
+SwapFree:         252888 kB
+Dirty:                32 kB
+Writeback:             0 kB
+AnonPages:        578784 kB
+Mapped:           586436 kB
+Shmem:              2324 kB
+Slab:             116268 kB
+SReclaimable:      48648 kB
+SUnreclaim:        67620 kB
+KernelStack:       11280 kB
+PageTables:        27264 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     1285516 kB
+Committed_AS:   31449564 kB
+VmallocTotal:     385024 kB
+VmallocUsed:           0 kB
+VmallocChunk:          0 kB
+CmaTotal:         327680 kB
+CmaFree:           16068 kB
+
+Filename				Type		Size	Used	Priority
+/dev/block/zram0                        partition	262140	9252	-1
+ 22:39:47 up 43 min,  0 users,  load average: 2.33, 2.74, 3.93

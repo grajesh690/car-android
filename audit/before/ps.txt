@@ -1,0 +1,192 @@
+  PID  PPID USER            RSS NAME                       
+    1     0 root           1772 init
+    2     0 root              0 [kthreadd]
+    3     2 root              0 [ksoftirqd/0]
+    4     2 root              0 [kworker/0:0]
+    5     2 root              0 [kworker/0:0H]
+    6     2 root              0 [kworker/u8:0]
+    7     2 root              0 [rcu_preempt]
+    8     2 root              0 [rcu_sched]
+    9     2 root              0 [rcu_bh]
+   10     2 root              0 [migration/0]
+   11     2 root              0 [lru-add-drain]
+   12     2 root              0 [cpuhp/0]
+   13     2 root              0 [cpuhp/1]
+   14     2 root              0 [migration/1]
+   15     2 root              0 [ksoftirqd/1]
+   17     2 root              0 [kworker/1:0H]
+   18     2 root              0 [cpuhp/2]
+   19     2 root              0 [migration/2]
+   20     2 root              0 [ksoftirqd/2]
+   22     2 root              0 [kworker/2:0H]
+   23     2 root              0 [cpuhp/3]
+   24     2 root              0 [migration/3]
+   25     2 root              0 [ksoftirqd/3]
+   27     2 root              0 [kworker/3:0H]
+   28     2 root              0 [kdevtmpfs]
+   29     2 root              0 [netns]
+  367     2 root              0 [oom_reaper]
+  368     2 root              0 [writeback]
+  370     2 root              0 [kcompactd0]
+  371     2 root              0 [crypto]
+  372     2 root              0 [bioset]
+  374     2 root              0 [kblockd]
+  397     2 root              0 [di_wq]
+  432     2 root              0 [sys_user]
+  443     2 root              0 [kworker/1:1]
+  444     2 root              0 [cfg80211]
+  455     2 root              0 [watchdogd]
+  469     2 root              0 [kworker/2:1]
+  530     2 root              0 [kswapd0]
+  531     2 root              0 [vmstat]
+  639     2 root              0 [vsync proc 0]
+  640     2 root              0 [vsync proc 1]
+  654     2 root              0 [kworker/3:1]
+  668     2 root              0 [bioset]
+  675     2 root              0 [tw]
+  759     2 root              0 [car-reverse-wq]
+  818     2 root              0 [dm_bufio_cache]
+  819     2 root              0 [cfinteractive]
+  824     2 root              0 [irq/75-sunxi-mm]
+  826     2 root              0 [kworker/3:2]
+  827     2 root              0 [irq/76-sunxi-mm]
+  829     2 root              0 [irq/77-sunxi-mm]
+  832     2 root              0 [bioset]
+  833     2 root              0 [mmcqd/0]
+  834     2 root              0 [bioset]
+  835     2 root              0 [mmcqd/0boot0]
+  836     2 root              0 [bioset]
+  837     2 root              0 [mmcqd/0boot1]
+  839     2 root              0 [irq/44-sdc1 cd]
+  840     2 root              0 [irq/78-sunxi-mm]
+  841     2 root              0 [kworker/1:2]
+  847     2 root              0 [kworker/u8:3]
+  907     2 root              0 [ipv6_addrconf]
+  908     2 root              0 [kworker/2:2]
+  929     2 root              0 [tve detect]
+  977     2 root              0 [kworker/1:1H]
+  978     2 root              0 [jbd2/mmcblk0p6-]
+  979     2 root              0 [ext4-rsv-conver]
+  981     2 root              0 [jbd2/mmcblk0p5-]
+  982     2 root              0 [ext4-rsv-conver]
+  986     1 root           1320 ueventd
+ 1326     2 root              0 [kworker/0:1H]
+ 1327     2 root              0 [jbd2/mmcblk0p9-]
+ 1328     2 root              0 [ext4-rsv-conver]
+ 1332     2 root              0 [jbd2/mmcblk0p1-]
+ 1333     2 root              0 [ext4-rsv-conver]
+ 1339     1 logd           8692 logd
+ 1343     1 system         2696 servicemanager
+ 1352     1 system         4428 hwservicemanager
+ 1359     1 system         2464 vndservicemanager
+ 1397     1 system         5036 android.hardware.keymaster@3.0-service
+ 1398     2 root              0 [kauditd]
+ 1422     2 root              0 [kworker/u9:0]
+ 1426     1 root           5480 vold
+ 1497     1 root           4996 netd
+ 1503     1 root          92984 zygote
+ 1520     2 root              0 [kworker/3:1H]
+ 1521     2 root              0 [kworker/2:1H]
+ 1544  1497 root           2328 iptables-restore
+ 1550  1497 root           2232 ip6tables-restore
+ 1551     1 system         3228 android.hidl.allocator@1.0-service
+ 1559     1 bluetooth      3312 android.hardware.bluetooth@1.0-service
+ 1562     1 cameraserver  19040 android.hardware.camera.provider@2.4-service
+ 1582     1 media          4188 android.hardware.cas@1.0-service
+ 1584     1 system         3336 android.hardware.configstore@1.0-service
+ 1615     1 media          6512 android.hardware.drm@1.0-service
+ 1622     1 media          5200 android.hardware.drm@1.0-service.widevine
+ 1625     1 system         4064 android.hardware.gatekeeper@1.0-service
+ 1630     1 gps            4636 android.hardware.gnss@1.0-service
+ 1647     2 root              0 [kworker/u8:4]
+ 1649     1 system         4016 android.hardware.graphics.allocator@2.0-service
+ 1653     1 system         6044 android.hardware.graphics.composer@2.1-service
+ 1656     1 system         3328 android.hardware.light@2.0-service
+ 1657     1 system         3356 android.hardware.memtrack@1.0-service
+ 1673     1 system         3464 android.hardware.sensors@1.0-service
+ 1674     1 root           4696 android.hardware.wifi@1.0-service
+ 1675     1 root           3540 healthd
+ 1676     1 system         3916 displayservice
+ 1677     1 root           2404 lmkd
+ 1678     1 system        11796 surfaceflinger
+ 1698     1 root           3976 thermalserviced
+ 1804     2 root              0 [gtp_wq]
+ 1896     2 root              0 [f_mtp]
+ 1919     1 shell          2324 sh
+ 1931     1 logd           2496 logcatd
+ 1953     1 root           5700 rild
+ 1955     1 root           9420 gocsdk
+ 2002     1 cameraserver  10440 cameraserver
+ 2017     1 drm            9236 drmserver
+ 2019     1 root           4200 installd
+ 2047     1 keystore       5504 keystore
+ 2053     1 media          5164 mediadrmserver
+ 2054     1 mediaex       13632 media.extractor
+ 2076     1 media          8712 media.metrics
+ 2077     1 root          20540 mediaserver
+ 2078     1 root           3424 storaged
+ 2080     1 wifi           4388 wificond
+ 2081     1 mediacodec    10976 media.codec
+ 2082     1 root           2072 radio_monitor
+ 2108     1 system         4552 gatekeeperd
+ 2144     1 tombstoned     2344 tombstoned
+ 2349  1503 system       191048 system_server
+ 2444  1955 root           3092 gocsdk
+ 3000     2 root              0 [xradio_wq]
+ 3021     2 root              0 [xradio_bh]
+ 3056  1503 u0_a11       208568 com.google.android.gms.persistent
+ 3094  1503 system        83140 com.tw.service
+ 3126  1503 system        66968 com.tw.bt
+ 3156     1 wifi           6868 wpa_supplicant
+ 3176  1503 u0_a26        57272 com.tw.eq
+ 3318  1503 u0_a46        93092 com.android.inputmethod.latin
+ 3344  1426 media_rw       3312 sdcard
+ 3357  1503 u0_a22       137720 com.android.systemui
+ 3400     1 webview_zygote 58312 webview_zygote32
+ 3600  1503 radio         81216 com.android.phone
+ 3637  1503 u0_a14       159364 com.dofun.variety
+ 3673  1503 u0_a11        60232 com.google.process.gservices
+ 3841  1503 u0_a42       204696 com.android.chrome
+ 3905  1503 system        67208 com.abupdate.fota_demo_iot
+ 4105  1503 u0_a66       166680 com.termux
+ 4584  1503 u0_a29        83352 com.tw.radio
+ 4819  1503 u0_a11       209444 com.google.android.gms
+ 5212  1503 u0_a11        65024 com.google.process.gapps
+ 5390  1503 u0_a55        81772 com.alensw.PicFolder:core
+ 5570     1 u0_a55          776 daemon
+ 5591  1503 u0_a55        71592 com.alensw.PicFolder:service
+ 5725     1 root           2164 sh
+ 5925  1503 system       135484 com.android.settings
+ 6008  1503 system        70036 com.tw.core
+ 6241  5725 root           2636 sleep
+ 6263 28130 shell          2836 dumpsys
+ 6265 28130 shell          6180 app_process
+ 6270 28130 shell          2176 sh
+ 6276 28130 shell          1776 app_process
+ 6280 28130 shell          2912 app_process
+ 6283 28130 shell          2616 ps
+ 6294  6270 shell          2448 uptime
+ 6333  4105 u0_a66         3384 bash
+ 6564  1503 u0_a17       129764 com.android.vending:background
+ 7507  1503 system        62436 com.tw.coreservice
+ 7991  1503 u0_a17       100164 com.android.vending:recovery_mode
+ 8811     2 root              0 [kworker/u9:1]
+ 8818  1503 u0_a51       161856 com.google.android.youtube
+ 9780  1503 u0_a11       156932 com.google.android.gms.ui
+10946  1503 u0_a12        89044 com.google.android.packageinstaller
+13363  1503 u0_a17       114340 com.android.vending:instant_app_installer
+13643  1503 bluetooth     66500 com.android.bluetooth
+20090  1503 system        49864 com.android.keychain
+20687  1503 u0_a5         54584 com.android.defcontainer
+21489  1503 u0_a7         75648 android.process.media
+21763  1503 u0_a30       146124 com.google.android.apps.maps
+22056     2 root              0 [kworker/u8:6]
+23571     2 root              0 [kworker/0:2]
+23716     1 audioserver    7320 android.hardware.audio@2.0-service
+23717     1 audioserver   11416 audioserver
+23785     2 root              0 [kworker/u8:7]
+28130     1 shell          1200 adbd
+28157     1 mdnsr           892 mdnsd
+32108  1503 u0_a42       109512 com.android.chrome:privileged_process0
+32565  3400 u0_i3        136636 com.android.chrome:sandboxed
+32634     2 root              0 [kworker/0:1]
